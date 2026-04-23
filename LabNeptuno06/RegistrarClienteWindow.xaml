@@ -1,0 +1,96 @@
+﻿<Window x:Class="LabNeptuno06.RegistrarClienteWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Registrar Cliente" Height="750" Width="400"
+        Background="#1E1E1E">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Registrar Cliente" FontSize="18" FontWeight="Bold"
+                   Foreground="#4CAF50" Margin="0,0,0,15"/>
+
+        <TextBlock Grid.Row="1" Text="ID Cliente:" Foreground="#AAAAAA"/>
+        <TextBox Grid.Row="2" x:Name="txtId" Height="25" VerticalAlignment="Top"
+                 Margin="0,0,0,10" Background="#2D2D2D" Foreground="White"
+                 BorderBrush="#4CAF50" BorderThickness="1" Padding="4,0"/>
+
+        <TextBlock Grid.Row="3" Text="Nombre Compañía:" Foreground="#AAAAAA"/>
+        <TextBox Grid.Row="4" x:Name="txtNombre" Height="25" VerticalAlignment="Top"
+                 Margin="0,0,0,10" Background="#2D2D2D" Foreground="White"
+                 BorderBrush="#4CAF50" BorderThickness="1" Padding="4,0"/>
+
+        <TextBlock Grid.Row="5" Text="Contacto:" Foreground="#AAAAAA"/>
+        <TextBox Grid.Row="6" x:Name="txtContacto" Height="25" VerticalAlignment="Top"
+                 Margin="0,0,0,10" Background="#2D2D2D" Foreground="White"
+                 BorderBrush="#4CAF50" BorderThickness="1" Padding="4,0"/>
+
+        <TextBlock Grid.Row="7" Text="Cargo:" Foreground="#AAAAAA"/>
+        <TextBox Grid.Row="8" x:Name="txtCargo" Height="25" VerticalAlignment="Top"
+                 Margin="0,0,0,10" Background="#2D2D2D" Foreground="White"
+                 BorderBrush="#4CAF50" BorderThickness="1" Padding="4,0"/>
+
+        <TextBlock Grid.Row="9" Text="Dirección:" Foreground="#AAAAAA"/>
+        <TextBox Grid.Row="10" x:Name="txtDireccion" Height="25" VerticalAlignment="Top"
+                 Margin="0,0,0,10" Background="#2D2D2D" Foreground="White"
+                 BorderBrush="#4CAF50" BorderThickness="1" Padding="4,0"/>
+
+        <TextBlock Grid.Row="11" Text="Ciudad:" Foreground="#AAAAAA"/>
+        <TextBox Grid.Row="12" x:Name="txtCiudad" Height="25" VerticalAlignment="Top"
+                 Margin="0,0,0,10" Background="#2D2D2D" Foreground="White"
+                 BorderBrush="#4CAF50" BorderThickness="1" Padding="4,0"/>
+
+        <TextBlock Grid.Row="13" Text="Región:" Foreground="#AAAAAA"/>
+        <TextBox Grid.Row="14" x:Name="txtRegion" Height="25" VerticalAlignment="Top"
+                 Margin="0,0,0,10" Background="#2D2D2D" Foreground="White"
+                 BorderBrush="#4CAF50" BorderThickness="1" Padding="4,0"/>
+
+        <TextBlock Grid.Row="15" Text="Cód. Postal:" Foreground="#AAAAAA"/>
+        <TextBox Grid.Row="16" x:Name="txtCodPostal" Height="25" VerticalAlignment="Top"
+                 Margin="0,0,0,10" Background="#2D2D2D" Foreground="White"
+                 BorderBrush="#4CAF50" BorderThickness="1" Padding="4,0"/>
+
+        <TextBlock Grid.Row="17" Text="País:" Foreground="#AAAAAA"/>
+        <TextBox Grid.Row="18" x:Name="txtPais" Height="25" VerticalAlignment="Top"
+                 Margin="0,0,0,10" Background="#2D2D2D" Foreground="White"
+                 BorderBrush="#4CAF50" BorderThickness="1" Padding="4,0"/>
+
+        <TextBlock Grid.Row="19" Text="Teléfono:" Foreground="#AAAAAA"/>
+        <TextBox Grid.Row="20" x:Name="txtTelefono" Height="25" VerticalAlignment="Top"
+                 Margin="0,0,0,10" Background="#2D2D2D" Foreground="White"
+                 BorderBrush="#4CAF50" BorderThickness="1" Padding="4,0"/>
+
+        <TextBlock Grid.Row="21" Text="Fax:" Foreground="#AAAAAA"/>
+        <TextBox Grid.Row="22" x:Name="txtFax" Height="25" VerticalAlignment="Top"
+                 Margin="0,0,0,10" Background="#2D2D2D" Foreground="White"
+                 BorderBrush="#4CAF50" BorderThickness="1" Padding="4,0"/>
+
+        <Button Grid.Row="23" Content="Guardar" Click="btnGuardar_Click"
+                Margin="0,40,0,0" Padding="10,8"
+                Background="#4CAF50" Foreground="White"
+                FontWeight="Bold" BorderThickness="0" Cursor="Hand"/>
+    </Grid>
+</Window>
